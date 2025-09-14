@@ -1,0 +1,73 @@
+/* General form container */
+form {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Headings */
+form h2 {
+  margin-bottom: 20px;
+  color: #00796b;
+  font-size: 2rem;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+form input:focus {
+  border-color: #00796b;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,121,107,0.3);
+}
+
+/* Labels */
+form label {
+  font-weight: 500;
+  color: #555;
+}
+
+/* Buttons */
+form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #00796b;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #004d40;
+}
+
+/* Error messages */
+form div[style*="color: red"] {
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+/* Optional: small responsive tweaks */
+@media (max-width: 480px) {
+  form {
+    margin: 20px;
+    padding: 20px;
+  }
+}

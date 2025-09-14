@@ -1,0 +1,89 @@
+/* General page */
+.app {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f6f8ff, #e0f7fa);
+  min-height: 100vh;
+  padding-bottom: 50px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #00796b;
+  padding: 15px 30px;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.user-role {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffe082;
+}
+
+.navbar .nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #ffd600;
+  text-decoration: underline;
+}
+
+/* Home / route content */
+#root {
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Card example for content */
+.card {
+  padding: 2em;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Logo animations */
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Optional: Add smooth transitions for links */
+.navbar .nav-links a {
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.navbar .nav-links a:hover {
+  transform: scale(1.05);
+}

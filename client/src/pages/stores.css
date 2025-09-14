@@ -1,0 +1,211 @@
+/* General page */
+.stores-page {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f6f8ff, #e0f7fa);
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.stores-page h1 {
+  color: #00796b;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Admin action buttons */
+.admin-options {
+  margin-bottom: 25px;
+}
+
+.admin-options .btn {
+  padding: 10px 20px;
+  margin: 0 10px 10px 0;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: #00796b;
+  color: white;
+}
+
+.admin-options .btn:hover {
+  background-color: #004d40;
+}
+
+/* Stores container grid */
+.stores-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Store card */
+.store-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.store-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.store-card h3 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+.store-card p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.give-rating {
+  background-color: #ff7043;
+  color: white;
+}
+
+.give-rating:hover {
+  background-color: #f4511e;
+}
+
+.view-ratings {
+  background-color: #29b6f6;
+  color: white;
+}
+
+.view-ratings:hover {
+  background-color: #0288d1;
+}
+
+.manage-store {
+  background-color: #9c27b0;
+  color: white;
+}
+
+.manage-store:hover {
+  background-color: #7b1fa2;
+}
+
+/* Add Store Form */
+.add-store {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.add-store h3 {
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+.add-store input {
+  display: block;
+  width: 80%;
+  padding: 10px;
+  margin: 10px auto;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.admin-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.add-store-btn {
+  background-color: #43a047;
+  color: white;
+}
+
+.add-store-btn:hover {
+  background-color: #2e7d32;
+}
+
+/* Modals */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.modal input {
+  padding: 8px;
+  width: 50px;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.submit {
+  background-color: #43a047;
+  color: white;
+}
+
+.submit:hover {
+  background-color: #2e7d32;
+}
+
+.cancel {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.cancel:hover {
+  background-color: #bdbdbd;
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  .stores-container {
+    grid-template-columns: 1fr;
+  }
+  .modal-content,
+  .add-store {
+    width: 90%;
+  }
+}
